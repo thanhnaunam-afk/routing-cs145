@@ -2,17 +2,18 @@
 
 ## Author and collaborators
 ### Author name
-(Your name and email address)
+Ngo Xuan Thanh
 
 ### Collaborators
-(List any other collaborators and describe help you got from other students in the class.)
+None
 
 ## Report
 (None)
 
 ## Citations
-(List any other source code or online resources your consulted.)
+Lecture slides (DV, LS, poisoned reverse, Dijkstra)
 
 ## Grading notes (if any)
 
 ## Extra credit attempted (if any)
+Implemented both DVrouter and LSrouter, all 12 tests pass.
